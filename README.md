@@ -2,7 +2,12 @@
 
 A home screen for LG TVs, for [Glasshouse](https://github.com/rorygallagher2024/glasshouse).
 
-![Ink: red ink curling up from the YouTube logo into dark water, above a curved row of app logos](preview.jpg)
+![Ink in motion: moving along YouTube, Plex, Stremio and Spotify, then opening Spotify](docs/tour.webp)
+
+| | | |
+|---|---|---|
+| ![Ink on YouTube](docs/still-1.jpg) | ![Ink on Spotify](docs/still-2.jpg) | ![Ink opening Spotify](docs/still-3.jpg) |
+| On YouTube | On Spotify | Opening Spotify |
 
 Ink in the colours of the app you're on, poured into dark water. It is a real fluid, worked out live, so it never moves the same way twice: old colours linger and swirl into new ones as you move along the row. Open an app and the ink billows up behind its logo.
 
